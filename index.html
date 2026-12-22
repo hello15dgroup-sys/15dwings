@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>15D WINGS | PRIVATE JET FLIGHTS | ARCHITECTS OF CERTAINTY</title>
 
     <link rel="icon" type="image/png" href="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png">
@@ -69,8 +69,8 @@
         .vigilance-bounce { animation: vigilance 3s infinite; }
         .stop-animation { animation: none !important; }
         
-        #corridor { position: fixed; inset: 0; background: #000; z-index: 99999; display: flex; align-items: center; justify-content: center; transition: opacity 1s ease-out; }
-        .statement { position: absolute; opacity: 0; font-family: 'Syncopate', sans-serif; letter-spacing: 0.3em; text-transform: uppercase; font-size: 0.9rem; transition: opacity 1.2s ease-in-out; text-align: center; width: 85%; }
+        #corridor { position: fixed; inset: 0; background: #000; z-index: 99999; display: flex; align-items: center; justify-content: center; transition: opacity 0.5s ease-out; }
+        .statement { position: absolute; opacity: 0; font-family: 'Syncopate', sans-serif; letter-spacing: 0.3em; text-transform: uppercase; font-size: 0.9rem; transition: opacity 0.6s ease-in-out; text-align: center; width: 85%; }
         #skip-btn { position: absolute; top: 80%; color: rgba(255,255,255,0.4); font-family: 'Syncopate'; font-size: 10px; cursor: pointer; letter-spacing: 0.3em; z-index: 10000; border: 1px solid rgba(255,255,255,0.15); padding: 8px 16px; border-radius: 4px; }
         
         .title-monument { font-family: 'Monument Extended', sans-serif; line-height: 0.95; text-transform: uppercase; letter-spacing: -0.04em; font-size: clamp(2.2rem, 10vw, 6rem); color: white; }
@@ -143,6 +143,10 @@
             <a href="#experiential-flights" class="hover:text-fbblue transition-colors">Experiences</a>
             <a href="https://portal.15dwings.com.ng" class="hover:text-fbblue transition-colors">Log In</a>
             <a href="#services" class="hover:text-fbblue transition-colors">Services</a>
+            <a href="https://empty.15dwings.com.ng" class="hover:text-fbblue transition-colors">Empty Legs</a>
+            <a href="https://urgent.15dwings.com.ng" class="hover:text-fbblue transition-colors">Urgent Flights</a>
+            <a href="https://broker.15dwings.com.ng" class="hover:text-fbblue transition-colors">Broker Network</a>
+            <a href="https://help.15dwings.com.ng" class="hover:text-fbblue transition-colors">Help</a>
         </div>
 
         <div class="flex items-center gap-3 z-50 relative">
@@ -166,6 +170,10 @@
         <a href="#experiential-flights" onclick="toggleMobileNav()" class="title-monument text-3xl text-white hover:text-fbblue transition">Experiences</a>
         <a href="https://portal.15dwings.com.ng" onclick="toggleMobileNav()" class="title-monument text-3xl text-white hover:text-fbblue transition">LOG IN</a>
         <a href="#services" onclick="toggleMobileNav()" class="title-monument text-3xl text-white hover:text-fbblue transition">Services</a>
+        <a href="https://empty.15dwings.com.ng" class="title-monument text-3xl text-white hover:text-fbblue transition">EMPTY LEGS</a>
+        <a href="https://urgent.15dwings.com.ng" class="title-monument text-3xl text-white hover:text-fbblue transition">URGENT FLIGHTS</a>
+        <a href="https://broker.15dwings.com.ng" class="title-monument text-3xl text-white hover:text-fbblue transition">BROKER NETWORK</a>
+        <a href="https://help.15dwings.com.ng" class="title-monument text-3xl text-white hover:text-fbblue transition">HELP & SUPPORT</a>
         
         <button onclick="toggleIntake(); toggleMobileNav()" class="btn-shimmer ui-sync text-sm mt-8 px-10 py-4 w-3/4 max-w-sm">
             BOOK FLIGHT
@@ -235,6 +243,55 @@
                 <button onclick="toggleIntake()" class="btn-shimmer ui-sync reveal mt-10">BOOK FLIGHT</button>
             </div>
         </header>
+
+        <!-- 15D WINGS™ SERVICE ECOSYSTEM -->
+        <section class="py-20 md:py-28 bg-white px-6 border-y border-gray-100" id="flight-options">
+            <div class="max-w-6xl mx-auto">
+                <div class="max-w-3xl mb-12 reveal">
+                    <span class="ui-sync text-fbblue text-[9px] block mb-4">ONE AVIATION ECOSYSTEM</span>
+                    <h2 class="title-monument text-2xl md:text-4xl text-nearblack mb-5" style="color:black">THE RIGHT FLIGHT PATH. THE RIGHT SUPPORT.</h2>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed">From planned private charters to urgent departures and published empty-leg opportunities, 15D Wings™ connects each mission to the appropriate booking and operator workflow.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <a href="https://fly.15dwings.com.ng" class="dash-border p-6 block hover:-translate-y-1 transition-transform">
+                        <span class="ui-sync text-[8px] text-fbblue">STANDARD BOOKINGS</span>
+                        <h3 class="title-monument text-lg mt-4 mb-3" style="color:black">PRIVATE CHARTERS</h3>
+                        <p class="text-gray-600 text-xs leading-relaxed">Plan a private flight with operational feasibility and coordinated operator sourcing.</p>
+                        <span class="block mt-5 text-fbblue text-xs font-bold">Plan a flight →</span>
+                    </a>
+                    <a href="https://urgent.15dwings.com.ng" class="dash-border p-6 block hover:-translate-y-1 transition-transform">
+                        <span class="ui-sync text-[8px] text-fbblue">LESS THAN 72 HOURS</span>
+                        <h3 class="title-monument text-lg mt-4 mb-3" style="color:black">URGENT FLIGHTS</h3>
+                        <p class="text-gray-600 text-xs leading-relaxed">A dedicated route for same-day and short-notice flight requests.</p>
+                        <span class="block mt-5 text-fbblue text-xs font-bold">Check urgent feasibility →</span>
+                    </a>
+                    <a href="https://empty.15dwings.com.ng" class="dash-border p-6 block hover:-translate-y-1 transition-transform">
+                        <span class="ui-sync text-[8px] text-fbblue">EMPTY-LEG INTELLIGENCE</span>
+                        <h3 class="title-monument text-lg mt-4 mb-3" style="color:black">EMPTY LEGS</h3>
+                        <p class="text-gray-600 text-xs leading-relaxed">Explore published repositioning opportunities and request operator reconfirmation.</p>
+                        <span class="block mt-5 text-fbblue text-xs font-bold">Explore empty legs →</span>
+                    </a>
+                    <a href="https://broker.15dwings.com.ng" class="dash-border p-6 block hover:-translate-y-1 transition-transform">
+                        <span class="ui-sync text-[8px] text-fbblue">PROFESSIONAL NETWORK</span>
+                        <h3 class="title-monument text-lg mt-4 mb-3" style="color:black">BROKER ECOSYSTEM</h3>
+                        <p class="text-gray-600 text-xs leading-relaxed">A structured environment for verified aviation brokers and commercial partners.</p>
+                        <span class="block mt-5 text-fbblue text-xs font-bold">Broker access →</span>
+                    </a>
+                </div>
+                <div class="mt-10 grid md:grid-cols-2 gap-6 bg-nearblack text-white p-7 md:p-10 rounded-2xl">
+                    <div>
+                        <span class="ui-sync text-[8px] text-fbblue">PAYMENT & SETTLEMENT</span>
+                        <h3 class="title-monument text-lg md:text-xl mt-3 mb-3 text-white">FIAT OR STABLECOIN. CLEAR SETTLEMENT.</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed">Eligible payments can be supported through fiat and stablecoin rails. Our operating model is designed for same-day settlement to operators once payment and mission clearances are complete.</p>
+                    </div>
+                    <div class="border-t md:border-t-0 md:border-l border-white/15 pt-6 md:pt-0 md:pl-8">
+                        <span class="ui-sync text-[8px] text-fbblue">PARTNER FRAMEWORK</span>
+                        <p class="text-sm text-gray-300 leading-relaxed mt-3">Banking and fiat payment services are facilitated by CBN-licensed partners. Digital-asset services are supported by SEC-licensed partners. 15D Wings™ works with regulated service providers; it does not present itself as a bank or digital-asset exchange.</p>
+                        <a href="faqs.html#refunds-and-payouts" class="inline-block mt-4 text-sm font-semibold text-white underline decoration-fbblue underline-offset-4">View settlement and refund information →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- SECTION 1: OPERATIONAL READINESS -->
         <section class="py-24 bg-white px-6 border-b border-gray-100" id="operational">
@@ -636,7 +693,10 @@
             
             <!-- THICKER, MORE CLICKABLE FOOTER LINKS -->
             <div class="flex flex-wrap justify-center gap-x-8 gap-y-4 mb-10 text-[10px] uppercase font-extrabold tracking-wider text-slate-800">
-                <a href="faqs.html" class="hover:text-fbblue hover:underline transition-all py-1 px-2 border border-transparent hover:border-fbblue/20 rounded-md">FAQ</a>
+                <a href="faqs.html" class="hover:text-fbblue hover:underline transition-all py-1 px-2 border border-transparent hover:border-fbblue/20 rounded-md">FAQ & REFUNDS</a>
+                <a href="https://empty.15dwings.com.ng" class="hover:text-fbblue hover:underline transition-all py-1 px-2 border border-transparent hover:border-fbblue/20 rounded-md">EMPTY LEGS</a>
+                <a href="https://broker.15dwings.com.ng" class="hover:text-fbblue hover:underline transition-all py-1 px-2 border border-transparent hover:border-fbblue/20 rounded-md">BROKER NETWORK</a>
+                <a href="https://help.15dwings.com.ng" class="hover:text-fbblue hover:underline transition-all py-1 px-2 border border-transparent hover:border-fbblue/20 rounded-md">HELP & SUPPORT</a>
                 <a href="flight request.html" onclick="toggleIntake(); return false;" class="hover:text-fbblue hover:underline transition-all py-1 px-2 border border-transparent hover:border-fbblue/20 rounded-md">Flight Request</a>
                 <a href="about us.html" class="hover:text-fbblue hover:underline transition-all py-1 px-2 border border-transparent hover:border-fbblue/20 rounded-md">About Us</a>
                 <a href="contact us.html" class="hover:text-fbblue hover:underline transition-all py-1 px-2 border border-transparent hover:border-fbblue/20 rounded-md">Contact</a>
