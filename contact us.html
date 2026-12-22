@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    
+    <!-- SEO Optimization -->
+    <title>Contact Mission Control | 15D Wings | Pioneers of Experiential Flights</title>
+    <meta name="description" content="Connect with 15D Wings Mission Control. Architects of certainty for private aviation and experiential flights in Nigeria.">
+    <meta name="keywords" content="private jet Nigeria contact, 15D Wings mission control, luxury flight coordination, Lagos private aviation">
+
+    <link rel="icon" type="image/png" href="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/monument-extended" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { fbblue: '#1877F2', nearblack: '#030507', offwhite: '#F9FAFB' },
+                    fontFamily: { 
+                        sync: ['Syncopate', 'sans-serif'], 
+                        monument: ['Monument Extended', 'sans-serif'], 
+                        lexend: ['Lexend', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body, html { 
+            margin: 0; padding: 0; background: #fff; 
+            -webkit-font-smoothing: antialiased; 
+            font-family: 'lexend', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Radar Line Animation */
+        .radar-container { position: relative; overflow: hidden; }
+        .radar-line { 
+            width: 100%; 
+            height: 2px; 
+            background: linear-gradient(90deg, transparent, #1877F2, transparent); 
+            position: absolute; 
+            left: 0; 
+            z-index: 10; 
+            animation: radarMove 5s linear infinite; 
+            opacity: 0.4;
+        }
+        @keyframes radarMove { 0% { top: 0%; } 100% { top: 100%; } }
+
+        .title-monument { font-family: 'Monument Extended', sans-serif; text-transform: uppercase; letter-spacing: -0.02em; color: #000; }
+        .ui-sync { font-family: 'Syncopate', sans-serif; text-transform: uppercase; letter-spacing: 0.3em; font-size: 0.65rem; font-weight: 700; }
+        
+        /* Behavioral Form Styling */
+        .mission-module {
+            background: #030507;
+            color: white;
+            border-radius: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: transform 0.3s ease;
+        }
+        .mission-module:focus-within {
+            transform: scale(1.01);
+            border-color: #1877F2;
+        }
+        .input-dark {
+            width: 100%; background: rgba(255,255,255,0.03); 
+            border: 1px solid rgba(255,255,255,0.1); 
+            border-radius: 12px; padding: 1.2rem; 
+            color: white; outline: none; transition: all 0.3s ease;
+        }
+        .input-dark:focus { background: rgba(255,255,255,0.07); border-color: #1877F2; }
+
+        .btn-mission { 
+            background: #1877F2; color: white; font-size: 0.7rem; 
+            padding: 1.2rem 2.5rem; border-radius: 14px; 
+            cursor: pointer; transition: all 0.3s ease; width: 100%;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .btn-mission:active { transform: scale(0.98); opacity: 0.9; }
+
+        /* Satellite View Map */
+        .sat-map {
+            width: 100%; height: 180px;
+            background-size: cover; background-position: center;
+            border-radius: 16px; margin-bottom: 1rem;
+            filter: grayscale(100%) contrast(1.2) brightness(0.8);
+            border: 1px solid rgba(0,0,0,0.05);
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .sat-map:hover {
+            filter: grayscale(80%) contrast(1.2) brightness(1);
+            border-color: rgba(24, 119, 242, 0.5);
+        }
+        .sat-map::after {
+            content: "SATELLITE FEED :: ACTIVE";
+            position: absolute; bottom: 8px; left: 8px;
+            font-family: 'Syncopate'; font-size: 5px; color: #1877F2;
+            letter-spacing: 2px;
+            background: rgba(0,0,0,0.6);
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+
+        .reveal { opacity: 0; transform: translateY(15px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal-active { opacity: 1; transform: translateY(0); }
+        
+        /* iOS Specific Spacing */
+        @supports (-webkit-touch-callout: none) {
+            .input-dark { font-size: 16px !important; } /* Prevents iOS auto-zoom */
+        }
+    </style>
+</head>
+<body class="bg-white text-nearblack font-lexend">
+
+    <!-- Nav -->
+    <nav class="fixed top-0 w-full z-[500] py-6 px-8 flex justify-between items-center bg-white/90 backdrop-blur-md border-b border-gray-50">
+        <a href="index.html">
+            <img src="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png" alt="15D Wings - Private Aviation Specialists" class="h-6 md:h-8">
+        </a>
+        <div class="hidden md:flex space-x-12 text-[9px] ui-sync text-gray-400">
+            <a href="index.html" class="hover:text-fbblue transition-colors">Home</a>
+            <a href="about us.html" class="hover:text-fbblue transition-colors">About</a>
+            <a href="contact us.html" class="text-fbblue">Contact</a>
+        </div>
+        <div class="flex items-center gap-4 z-50">
+            <a href="flight request.html" class="hidden md:inline-block ui-sync text-[9px] bg-fbblue text-white px-5 py-2.5 rounded-full hover:shadow-lg transition-all active:scale-95">INITIATE FLIGHT</a>
+            <button id="hamburger-btn" onclick="toggleMobileNav()" class="md:hidden text-nearblack p-1 focus:outline-none" aria-label="Toggle Navigation">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[400] transform translate-x-full flex flex-col justify-center items-center space-y-10 transition-transform duration-500 ease-in-out">
+        <div class="absolute top-0 left-0 w-full h-full tech-grid opacity-30 pointer-events-none"></div>
+        <a href="index.html" class="title-monument text-3xl text-nearblack hover:text-fbblue transition p-2">Home</a>
+        <a href="about.html" class="title-monument text-3xl text-nearblack hover:text-fbblue transition p-2">About</a>
+        <a href="contact us.html" class="title-monument text-3xl text-fbblue transition p-2">Contact</a>
+        <a href="flight request.html" class="ui-sync text-[10px] bg-fbblue text-white px-8 py-3 rounded-full hover:shadow-lg transition-all mt-4">INITIATE FLIGHT</a>
+    </div>
+
+    <main class="radar-container pt-32 pb-24">
+        <div class="radar-line"></div>
+        
+        <div class="max-w-6xl mx-auto px-6">
+            
+            <!-- Header -->
+            <header class="mb-20 reveal">
+                <span class="ui-sync text-[9px] text-fbblue mb-4 block">System Command</span>
+                <h1 class="title-monument text-3xl md:text-5xl leading-[1.1] mb-6">
+                    Contact <br><span class="text-fbblue">Mission Control.</span>
+                </h1>
+                <p class="text-gray-400 text-base md:text-xl max-w-2xl font-light italic">
+                    "Let us discuss your Next Flight Experience below."
+                </p>
+            </header>
+
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                
+                <!-- Behavioral Dark Form -->
+                <div class="mission-module p-8 md:p-12 reveal">
+                    <div class="mb-10 flex justify-between items-end">
+                        <div>
+                            <h2 class="ui-sync text-[10px] text-fbblue mb-2">Primary Intake</h2>
+                            <p class="text-gray-400 text-[10px]">Transmission secured via 256-bit encryption.</p>
+                        </div>
+                        
+                    </div>
+
+                    <form id="contact-form" class="space-y-8">
+                        <div>
+                            <label class="ui-sync text-[8px] text-gray-500 mb-3 block">Identity</label>
+                            <input type="text" name="name" required placeholder="Name or Organization" class="input-dark">
+                        </div>
+                        <div>
+                            <label class="ui-sync text-[8px] text-gray-500 mb-3 block">Email</label>
+                            <input type="email" name="email" required placeholder="yourmail@org.com" class="input-dark">
+                        </div>
+                        <div>
+                            <label class="ui-sync text-[8px] text-gray-500 mb-3 block">Subject</label>
+                            <textarea name="message" required rows="4" placeholder="Please write the full details here..." class="input-dark"></textarea>
+                        </div>
+
+                        <button type="submit" id="submit-btn" class="btn-mission ui-sync">
+                            SEND TO ARCHITECTS
+                        </button>
+
+                        <div id="form-status" class="hidden p-4 rounded-xl text-[10px] ui-sync mt-4 border border-blue-900/30"></div>
+                    </form>
+                </div>
+
+                <!-- Right Column Info -->
+                <div class="space-y-16">
+                    
+                    <!-- Satellite Locations -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 reveal">
+                        <div>
+                            <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x103bf5d6d2d21b9b:0xb13d8d3ef0636fe5?sa=X&ved=1t:8290&hl=en-NL&ictx=111" target="_blank" class="block cursor-pointer" title="View Satellite Map">
+                                <div class="sat-map" style="background-image: url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=800&auto=format&fit=crop');"></div>
+                            </a>
+                            <span class="ui-sync text-[8px] text-fbblue mb-2 block">Lagos HQ</span>
+                            <h3 class="font-bold text-sm mb-1">Heritage Place</h3>
+                            <p class="text-[10px] text-gray-400">Ikoyi, Lagos, Nigeria.</p>
+                        </div>
+                        <div>
+                            <a href="https://www.google.com/maps?q=Murtala+Muhammed+Airport+GAT" target="_blank" class="block cursor-pointer" title="View Operational Base Map">
+                                <div class="sat-map" style="background-image: url('https://images.unsplash.com/photo-1541339907198-e08759dfc3f3?q=80&w=800&auto=format&fit=crop');"></div>
+                            </a>
+                            <span class="ui-sync text-[8px] text-fbblue mb-2 block">Support</span>
+                            <h3 class="font-bold text-sm mb-1">Direct Relay</h3>
+                            <a href="mailto:ops@15dwings.com.ng" class="text-[10px] text-gray-400">ops@15dwings.com.ng</a>
+                        </div>
+                    </div>
+
+                    <!-- Direct Concierge (Subtle/Invisible) -->
+                    <div class="pt-12 border-t border-gray-100 opacity-20 hover:opacity-100 transition-opacity duration-700 reveal">
+                        <div class="max-w-xs">
+                            <h4 class="ui-sync text-[8px] text-gray-400 mb-4">Direct Concierge</h4>
+                            <p class="text-[10px] text-gray-500 leading-relaxed mb-6 italic">
+                                "Due to high volume, human responses on this relay may take up to 180 minutes. For an immediate response, the primary intake form is your fastest path to certainty."
+                            </p>
+                            <a href="https://wa.me/2349167621703" target="_blank" class="text-[9px] ui-sync text-nearblack flex items-center gap-2">
+                             <span class="text-fbblue"> ACCESS CONCIERGE→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- SEO Footer Block -->
+                    <div class="pt-8 reveal">
+                        <details class="group">
+                            <summary class="list-none flex items-center justify-between cursor-pointer">
+                                <span class="ui-sync text-[7px] text-gray-300">System Capability Index</span>
+                                <span class="text-gray-200 text-xs transition-transform group-open:rotate-180">↓</span>
+                            </summary>
+                            <div class="mt-6 grid grid-cols-3 gap-2 text-[6px] ui-sync text-gray-300 leading-loose uppercase">
+                                <div>/ Tech Founders</div><div>/ Private Equity</div><div>/ Family Offices</div>
+                                <div>/ Royal Houses</div><div>/ Oil Magnates</div><div>/ Diplomats</div>
+                                <div>/ Art Collectors</div><div>/ Sports Owners</div><div>/ Global Executives</div>
+                                <div>/ Logistics Hubs</div><div>/ Aircraft Owners</div><div>/ FBO Managers</div>
+                                <div class="col-span-3 pt-2 text-fbblue opacity-50 italic">Pioneers of Experiential Flight Coordination</div>
+                            </div>
+                        </details>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-16 border-t border-gray-50 text-center relative z-10 bg-white">
+        <img src="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png" alt="15D Wings Logo" class="h-5 mx-auto mb-6 grayscale opacity-20">
+        
+        <div class="flex flex-wrap justify-center gap-6 mb-8 ui-sync text-[7px] text-gray-400 uppercase tracking-widest">
+            <a href="about us.html" class="hover:text-fbblue transition">About Us</a>
+            <a href="privacy policy.html" class="hover:text-fbblue transition">Privacy Policy</a>
+            <a href="tos.html" class="hover:text-fbblue transition">Terms of Service</a>
+            <a href="legal.html" class="hover:text-fbblue transition">Legal</a>
+        </div>
+
+        <p class="text-[7px] text-gray-300 ui-sync tracking-[0.6em]">ARCHITECTS OF CERTAINTY // © 2026</p>
+    </footer>
+
+    <script>
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzBrNRm3fKxB119_9lazs7EfrFsUll-9WDH1nACKuWQrl7XayWdopVjZrT_ynhNuJM/exec';
+        const form = document.getElementById('contact-form');
+        const btn = document.getElementById('submit-btn');
+        const status = document.getElementById('form-status');
+
+        function toggleMobileNav() {
+            const menu = document.getElementById('mobile-menu');
+            const hamburger = document.getElementById('hamburger-btn');
+            
+            if (menu.classList.contains('translate-x-full')) {
+                menu.classList.remove('translate-x-full');
+                hamburger.innerHTML = '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>';
+            } else {
+                menu.classList.add('translate-x-full');
+                hamburger.innerHTML = '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>';
+            }
+        }
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            btn.disabled = true;
+            btn.textContent = 'TRANSMITTING...';
+            
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData.entries());
+
+            try {
+                await fetch(SCRIPT_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    cache: 'no-cache',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+
+                status.classList.remove('hidden', 'text-red-500');
+                status.classList.add('text-fbblue');
+                status.innerHTML = 'MISSION DATA RECEIVED. STANDBY FOR ARCHITECT ALIGNMENT.';
+                form.reset();
+            } catch (error) {
+                status.classList.remove('hidden', 'text-fbblue');
+                status.classList.add('text-red-500');
+                status.innerHTML = 'LINK ERROR. PLEASE RELAY VIA DIRECT CONCIERGE.';
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'SEND TO ARCHITECTS';
+            }
+        });
+
+        const observer = new IntersectionObserver((entries) => { 
+            entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('reveal-active'); }); 
+        }, { threshold: 0.1 }); 
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

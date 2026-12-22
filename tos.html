@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>15D WINGS™ | TERMS OF SERVICE & PROTOCOL</title>
+    
+    <!-- Favicon Configuration -->
+    <link rel="icon" type="image/png" href="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png">
+    <link rel="shortcut icon" type="image/png" href="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png">
+
+    <!-- OpenGraph Social Media Preview Tags -->
+    <meta property="og:title" content="15D WINGS™ | COVENANT & PROTOCOL">
+    <meta property="og:description" content="A premium flight-coordination, capital security, and safety-assurance infrastructure operated by Sky Party LTD.">
+    <meta property="og:image" content="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png">
+    <meta property="og:url" content="https://wings.15d.name.ng">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="15D Wings™">
+
+    <!-- Twitter Preview Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="15D WINGS™ | TERMS OF SERVICE & PROTOCOL">
+    <meta name="twitter:description" content="A premium flight-coordination, capital security, and safety-assurance infrastructure operated by Sky Party LTD.">
+    <meta name="twitter:image" content="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/monument-extended" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { 
+                        fbblue: '#1877F2', 
+                        nearblack: '#030507', 
+                        luxurygray: '#F9FAFB',
+                        legalblue: '#0E59C2'
+                    },
+                    fontFamily: { 
+                        sync: ['Syncopate', 'sans-serif'], 
+                        monument: ['Monument Extended', 'sans-serif'], 
+                        lexend: ['Lexend', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body, html { margin: 0; padding: 0; background: #F9FAFB; -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+        
+        /* TECH GRID WITH RADAR LINE */
+        .tech-grid {
+            background-image: linear-gradient(rgba(24, 119, 242, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(24, 119, 242, 0.02) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .radar-line {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: rgba(24, 119, 242, 0.2);
+            box-shadow: 0 0 15px rgba(24, 119, 242, 0.3);
+            z-index: 1000;
+            pointer-events: none;
+            animation: radar-sweep 8s linear infinite;
+        }
+
+        @keyframes radar-sweep {
+            0% { top: -5%; }
+            100% { top: 105%; }
+        }
+
+        /* LIGHTER, MORE SOPHISTICATED TYPOGRAPHY */
+        .title-monument { 
+            font-family: 'Monument Extended', sans-serif; 
+            font-weight: 500; 
+            line-height: 1.25; 
+            text-transform: uppercase; 
+            color: #030507; 
+            letter-spacing: 0.02em; 
+        }
+        
+        .ui-sync { 
+            font-family: 'Syncopate', sans-serif; 
+            text-transform: uppercase !important; 
+            letter-spacing: 0.18em; 
+            font-weight: 600; 
+        }
+
+        .body-lexend { 
+            font-family: 'Lexend', sans-serif; 
+            color: #374151; 
+            font-weight: 300; 
+            line-height: 1.75; 
+        }
+
+        .scrollbar-hidden::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hidden {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .glow-border {
+            box-shadow: 0 0 0 1px rgba(24, 119, 242, 0.06);
+            transition: all 0.3s ease;
+        }
+        .glow-border:hover {
+            box-shadow: 0 0 12px rgba(24, 119, 242, 0.12);
+            border-color: rgba(24, 119, 242, 0.25);
+        }
+        
+        .transition-all-custom {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+    </style>
+</head>
+<body class="bg-[#F9FAFB] text-nearblack body-lexend text-sm md:text-base selection:bg-fbblue/20">
+
+    <div class="radar-line"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="fixed top-0 w-full z-[100] py-4 px-6 md:px-10 flex justify-between items-center bg-white/95 backdrop-blur-md border-b border-gray-100">
+        <div class="flex items-center space-x-3">
+            <img src="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png" class="h-5 md:h-6" alt="15D Wings™">
+            <span class="text-gray-300 hidden md:inline">|</span>
+            <span class="ui-sync text-[8px] text-gray-400 tracking-widest hidden md:inline">COVENANT ARCHITECTURE</span>
+        </div>
+        
+        <!-- Toggle System Controls -->
+        <div class="flex bg-gray-100 p-1 rounded-none space-x-1 border border-gray-200">
+            <button onclick="switchTab('tos')" id="btn-tos" class="px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom bg-white text-fbblue shadow-sm">
+                Agreement of Collaboration
+            </button>
+            <button onclick="switchTab('privacy')" id="btn-privacy" class="px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom text-gray-500 hover:text-nearblack">
+                Privacy Policy & Security
+            </button>
+        </div>
+
+        <a href="https://15dwings.com.ng/flight%20request" class="ui-sync text-[7px] md:text-[8px] bg-fbblue text-white px-3 md:px-5 py-2.5 hover:bg-nearblack transition duration-300">
+            REQUEST FLIGHT
+        </a>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="tech-grid min-h-screen pt-24 md:pt-36 pb-20 px-4 md:px-10 max-w-[1600px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Sidebar Navigation / Filter Pane -->
+        <div class="lg:col-span-3 lg:sticky lg:top-36 h-fit space-y-6">
+            
+            <!-- Context Header Card -->
+            <div class="bg-white p-6 border border-gray-100 shadow-sm relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 h-full bg-fbblue"></div>
+                <p class="ui-sync text-[9px] text-fbblue mb-2">SYSTEM ALLY & OPERATOR</p>
+                <h3 class="title-monument text-lg tracking-wider">15D WINGS™</h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                    A premium aviation brand and trading name of <br><strong>Sky Party LTD</strong> (RC 8997727). Dedicated to supporting passengers, brokers, and certified aircraft operators with secure capital handling, digital manifest synchronization, and professional dispatch coordination.
+                </p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px] text-gray-400">
+                    <span>Revision: 2026.04</span>
+                    <span class="inline-block w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                </div>
+            </div>
+
+            <!-- Stakeholder Filter Controls -->
+            <div class="bg-white p-6 border border-gray-100 shadow-sm">
+                <p class="ui-sync text-[9px] text-gray-400 mb-4 tracking-wider">FILTER BY STAKEHOLDER</p>
+                <div class="space-y-2" id="filter-controls">
+                    <button onclick="filterContent('all')" class="w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center bg-gray-50 border-l-2 border-fbblue text-nearblack font-semibold" id="filter-all">
+                        <span>Show All Clauses</span>
+                        <span class="text-[9px] bg-gray-200 text-gray-600 px-1.5 py-0.5 rounded">All</span>
+                    </button>
+                    <button onclick="filterContent('client')" class="w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center hover:bg-gray-50 border-l-2 border-transparent text-gray-500 hover:text-nearblack" id="filter-client">
+                        <span>Clients & PAs</span>
+                        <span class="text-[9px] bg-blue-100 text-blue-700 px-1.5 py-0.5 rounded">Client</span>
+                    </button>
+                    <button onclick="filterContent('operator')" class="w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center hover:bg-gray-50 border-l-2 border-transparent text-gray-500 hover:text-nearblack" id="filter-operator">
+                        <span>Aircraft Operators</span>
+                        <span class="text-[9px] bg-emerald-100 text-emerald-700 px-1.5 py-0.5 rounded font-mono">Carrier</span>
+                    </button>
+                    <button onclick="filterContent('broker')" class="w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center hover:bg-gray-50 border-l-2 border-transparent text-gray-500 hover:text-nearblack" id="filter-broker">
+                        <span>Brokers & Agents</span>
+                        <span class="text-[9px] bg-purple-100 text-purple-700 px-1.5 py-0.5 rounded">Agent</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Anchor Index -->
+            <div class="bg-white p-6 border border-gray-100 shadow-sm">
+                <p class="ui-sync text-[9px] text-gray-400 mb-3 tracking-wider">SECTION ANCHORS</p>
+                <div class="space-y-2 text-xs text-gray-500" id="anchor-list"></div>
+            </div>
+        </div>
+
+        <!-- Document View Panel -->
+        <div class="lg:col-span-9 bg-white p-6 md:p-12 border border-gray-100 shadow-sm relative">
+            
+            <!-- Document 1: TERMS OF SERVICE / AGREEMENT OF COLLABORATION -->
+            <article id="doc-tos" class="space-y-16">
+                
+                <header class="border-b border-gray-100 pb-8">
+                    <span class="text-xs ui-sync text-fbblue bg-blue-50 px-2.5 py-1 inline-block mb-4">MUTUAL TRUST COVENANT</span>
+                    <h1 class="title-monument text-2xl md:text-3xl text-nearblack tracking-wide">Agreement of Collaboration</h1>
+                    <p class="text-xs text-gray-400 mt-2 font-mono">EFFECTIVE DATE: MARCH 29, 2026 | COOPERATIVE REVISION 26-D</p>
+                </header>
+
+                <!-- Preamble / Introduction -->
+                <section class="space-y-4 filter-target" data-stakeholders="all client operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">1.0 Purpose & Operational Scope</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        This covenant defines the operational framework between our distinguished charterers, personal assistants, brokerage houses, and certified aircraft operating partners (the "Operators"). 15D Wings™ is a high-fidelity flight-coordination and safety-assurance infrastructure operated under the corporate registry of <strong>Sky Party LTD</strong> (RC 8997727), registered under the laws of the Federal Republic of Nigeria.
+                    </p>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        <strong>Service Role:</strong> 15D Wings™ is <strong>not a direct air carrier</strong>. The platform acts as a coordination and dispatch support system, providing flight tracking, data verification, and secure financial processing. All physical flights are executed with absolute authority by direct air carriers holding valid, active Air Operator Certificates (AOC) issued by regional civil aviation authorities (such as the NCAA).
+                    </p>
+                </section>
+
+                <!-- Operational Standards -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client operator">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">2.0 Operational Standards & Flight Execution</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        To maintain a flawless safety standard, flights coordinated through the network require verified compliance across core operational criteria, including active landing/overflight permits, mechanical aircraft positioning, certified flight crew readiness, fuel arrangement confirmations, and verified capital allocation.
+                    </p>
+                </section>
+
+                <!-- Client-Side Rules & Manifest Data -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">3.0 Client & Personal Assistant Responsibilities</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <div class="border-b border-gray-100 pb-4">
+                            <h3 class="font-semibold text-nearblack mb-1">3.1 Manifest Integrity & Document Validity</h3>
+                            <p>
+                                Clients and authorized agents must submit accurate passenger manifest details. Names must match passport/ID data exactly as displayed on official travel documents to comply with local aviation security protocols. Passports must remain valid for the required statutory period beyond arrival dates.
+                            </p>
+                        </div>
+                        <div class="border-b border-gray-100 pb-4">
+                            <h3 class="font-semibold text-nearblack mb-1">3.2 Sourcing Activation Fee, Platform Fees & Cancellations</h3>
+                            <p>
+                                Voluntary client-side cancellations are governed strictly by the assigned <strong>aircraft operator’s terms and conditions</strong>. 15D Wings™ does not issue or retain flight credits as a standard practice; however, if a client explicitly insists and elects to retain funds as a Flight Credit at their own discretion, it may be accommodated within our operator network.
+                            </p>
+                            <p class="mt-3">
+                                The Sourcing Activation Payment covers initial route validation, aircraft sourcing, and quotation coordination. Once a valid operator quotation meeting disclosed requirements is presented, the Sourcing Activation Payment becomes the earned sourcing fee. If a suitable aircraft cannot be sourced, or if the client withdraws prior to quotation delivery, the activation payment is refunded, less authorized non-refundable third-party expenses.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-nearblack mb-1">3.3 Refund Processing & Financial Audits</h3>
+                            <p>
+                                All cash reimbursements pass through internal legal and financial compliance audits prior to disbursement. Once approved, refunds are processed directly to the original payment channel within <strong>3 to 5 business days</strong> (or up to <strong>7 to 14 business days</strong> for complex cross-border or banking reconciliation cases).
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Financial Escrow & Assurance -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client operator">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">4.0 Capital Security & Mission Assurance</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <p class="leading-relaxed">
+                            To ensure financial transparency and protect operating partners and clients, 15D Wings™ utilizes secure financial processing and maintains the <strong>15D Wings™ Mission Contingency Fund</strong> to support mission readiness, positioning, and execution oversight. When a mission is confirmed, operator payouts and contingency fund allocations are handled through secure financial channels, with transparent post-mission reporting and reconciliation for unutilized balances.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Operator & Broker Guidelines -->
+                <section class="space-y-6 filter-target" data-stakeholders="all operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">5.0 Operator & Intermediary Protocols</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <p>
+                            Certified operators and registered brokers must maintain verified communications, accurate compliance records, and adhere to established scheduling and milestone windows. Prompt communication of operational updates ensures uninterrupted service delivery across the network.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Limits of Liability -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">6.0 Limits of Liability</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <p>
+                            Under no circumstances shall Sky Party LTD, 15D Wings™, or their respective directors, crew, or agents be held liable for third-party operator failures, meteorological delays, physical runway restrictions, or regional slot closures beyond platform control.
+                        </p>
+                    </div>
+                </section>
+
+            </article>
+
+            <!-- Document 2: PRIVACY POLICY -->
+            <article id="doc-privacy" class="space-y-16 hidden">
+                
+                <header class="border-b border-gray-100 pb-8">
+                    <span class="text-xs ui-sync text-fbblue bg-blue-50 px-2.5 py-1 inline-block mb-4">DATA SECURITY PROTOCOL</span>
+                    <h1 class="title-monument text-2xl md:text-3xl text-nearblack tracking-wide">Privacy Policy & Secure Data Manifesto</h1>
+                    <p class="text-xs text-gray-400 mt-2 font-mono">LAST UPDATED: MARCH 29, 2026 | NDPR & GDPR COMPLIANT SECURITY</p>
+                </header>
+
+                <!-- Data Protection Framework -->
+                <section class="space-y-4 filter-target" data-stakeholders="all client operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">1.0 Data Protection Framework & Jurisdiction</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        Because premium aviation manifests require sensitive Passenger Identifiable Information (PII), our data pipelines are engineered to meet the strict legal constraints of the <strong>Nigeria Data Protection Regulation (NDPR)</strong>, the <strong>General Data Protection Regulation (GDPR)</strong>, and national security directives governing global <strong>Advance Passenger Information Systems (APIS)</strong>.
+                    </p>
+                </section>
+
+                <!-- Data Ingestion Pipelines -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">2.0 Types of Data Captured</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        To fulfill border control clearances, immigration checklists, and manifest generations, the platform securely handles standard identification parameters, passport details, APIS metrics, health declarations, and luggage/cargo characteristics.
+                    </p>
+                </section>
+
+                <!-- Transmission Rules & Encryption Guardrails -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">3.0 Strict Digital Security Mandates</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <div class="p-4 bg-red-50 border border-red-100 text-red-800 text-xs font-mono">
+                            <strong>ANTI-PLAINTEXT TRANSMISSION BAN:</strong> Passenger passport details and flight manifests must never be sent via unencrypted channels. Secure portals and encrypted pipelines are enforced.
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Third Party Sharing Policies -->
+                <section class="space-y-6 filter-target" data-stakeholders="all operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">4.0 Third-Party Sharing Rules</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        Data is shared strictly on a need-to-know operational basis with certified civil aviation regulators, direct aircraft flight crews, and authorized ground handling agents for customs and clearance purposes.
+                    </p>
+                </section>
+
+                <!-- Data Retention & Deletion Laws -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">5.0 Storage Retention & Deletion Rights</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        Manifest data uploaded is automatically managed and deleted or anonymized following standard retention cycles, save for mandatory tax or regulatory archives. Requests for data expungement can be directed to <strong class="text-nearblack font-semibold">ops@15dwings.com.ng</strong>.
+                    </p>
+                </section>
+
+            </article>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-20 py-10 px-6 border-t border-gray-100 bg-white">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0 text-xs text-gray-400">
+            <div class="flex items-center space-x-3">
+                <img src="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png" class="h-4" alt="15D Wings™">
+                <span>© 2026 Sky Party LTD RC 8997727. All Rights Reserved.</span>
+            </div>
+            <div class="flex space-x-6 ui-sync text-[8px]">
+                <span class="text-fbblue">ARCHITECTS OF CERTAINTY</span>
+                <a href="mailto:ops@15dwings.com.ng" class="hover:text-nearblack transition">CONTACT OPERATIONS</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Navigation Logic -->
+    <script>
+        const anchorsData = {
+            tos: [
+                { id: "1.0", label: "Purpose & Scope", text: "1.0 Purpose" },
+                { id: "2.0", label: "Operational Standards", text: "2.0 Standards" },
+                { id: "3.0", label: "Client Responsibilities", text: "3.0 Clients" },
+                { id: "4.0", label: "Capital Security", text: "4.0 Assurance" },
+                { id: "5.0", label: "Operator Protocols", text: "5.0 Protocols" },
+                { id: "6.0", label: "Liability Limits", text: "6.0 Liability" }
+            ],
+            privacy: [
+                { id: "1.0", label: "Data Framework", text: "1.0 Framework" },
+                { id: "2.0", label: "Captured Datatypes", text: "2.0 Information" },
+                { id: "3.0", label: "Security Mandates", text: "3.0 Protection" },
+                { id: "4.0", label: "Third-Party Sharing", text: "4.0 Clearances" },
+                { id: "5.0", label: "Retention Rights", text: "5.0 Retention" }
+            ]
+        };
+
+        let currentTab = 'tos';
+        let currentFilter = 'all';
+
+        function switchTab(tabId) {
+            currentTab = tabId;
+            const tosBtn = document.getElementById('btn-tos');
+            const privacyBtn = document.getElementById('btn-privacy');
+            const tosDoc = document.getElementById('doc-tos');
+            const privacyDoc = document.getElementById('doc-privacy');
+
+            if (tabId === 'tos') {
+                tosBtn.className = "px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom bg-white text-fbblue shadow-sm";
+                privacyBtn.className = "px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom text-gray-500 hover:text-nearblack";
+                tosDoc.classList.remove('hidden');
+                privacyDoc.classList.add('hidden');
+            } else {
+                privacyBtn.className = "px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom bg-white text-fbblue shadow-sm";
+                tosBtn.className = "px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom text-gray-500 hover:text-nearblack";
+                privacyDoc.classList.remove('hidden');
+                tosDoc.classList.add('hidden');
+            }
+
+            renderAnchors();
+            filterContent(currentFilter);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderAnchors() {
+            const container = document.getElementById('anchor-list');
+            container.innerHTML = '';
+            
+            anchorsData[currentTab].forEach(anchor => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left py-1 hover:text-fbblue transition block border-b border-gray-50 pb-1.5 truncate";
+                btn.innerHTML = `<span class="font-mono text-fbblue mr-1">${anchor.id}</span> ${anchor.label}`;
+                
+                btn.onclick = () => {
+                    const sections = document.querySelectorAll(`#doc-${currentTab} h2`);
+                    for (let s of sections) {
+                        if (s.textContent.includes(anchor.id)) {
+                            s.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                            break;
+                        }
+                    }
+                };
+                container.appendChild(btn);
+            });
+        }
+
+        function filterContent(stakeholder) {
+            currentFilter = stakeholder;
+            
+            const buttons = ['all', 'client', 'operator', 'broker'];
+            buttons.forEach(btnId => {
+                const element = document.getElementById(`filter-${btnId}`);
+                if (btnId === stakeholder) {
+                    element.className = "w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center bg-gray-100 border-l-2 border-fbblue text-nearblack font-semibold";
+                } else {
+                    element.className = "w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center hover:bg-gray-50 border-l-2 border-transparent text-gray-500 hover:text-nearblack";
+                }
+            });
+
+            const blocks = document.querySelectorAll('.filter-target');
+            blocks.forEach(block => {
+                const targets = block.getAttribute('data-stakeholders').split(' ');
+                if (stakeholder === 'all' || targets.includes(stakeholder)) {
+                    block.style.display = 'block';
+                    block.classList.add('opacity-100');
+                } else {
+                    block.style.display = 'none';
+                    block.classList.remove('opacity-100');
+                }
+            });
+        }
+
+        window.onload = function() {
+            renderAnchors();
+            filterContent('all');
+        }
+    </script>
+</body>
+</html>

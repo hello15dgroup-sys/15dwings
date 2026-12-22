@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>15D WINGS | TERMS OF SERVICE & PROTOCOL</title>
+    
+    <!-- Favicon Configuration -->
+    <link rel="icon" type="image/png" href="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png">
+    <link rel="shortcut icon" type="image/png" href="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png">
+
+    <!-- OpenGraph Social Media Preview Tags -->
+    <meta property="og:title" content="15D WINGS | COVENANT & PROTOCOL">
+    <meta property="og:description" content="A premium flight-coordination, capital security, and safety-assurance infrastructure operated by Sky Party LTD.">
+    <meta property="og:image" content="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png">
+    <meta property="og:url" content="https://wings.15d.name.ng">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="15D Wings">
+
+    <!-- Twitter Preview Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="15D WINGS | TERMS OF SERVICE & PROTOCOL">
+    <meta name="twitter:description" content="A premium flight-coordination, capital security, and safety-assurance infrastructure operated by Sky Party LTD.">
+    <meta name="twitter:image" content="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/monument-extended" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { 
+                        fbblue: '#1877F2', 
+                        nearblack: '#030507', 
+                        luxurygray: '#F9FAFB',
+                        legalblue: '#0E59C2'
+                    },
+                    fontFamily: { 
+                        sync: ['Syncopate', 'sans-serif'], 
+                        monument: ['Monument Extended', 'sans-serif'], 
+                        lexend: ['Lexend', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body, html { margin: 0; padding: 0; background: #F9FAFB; -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+        
+        /* TECH GRID WITH RADAR LINE */
+        .tech-grid {
+            background-image: linear-gradient(rgba(24, 119, 242, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(24, 119, 242, 0.02) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .radar-line {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: rgba(24, 119, 242, 0.2);
+            box-shadow: 0 0 15px rgba(24, 119, 242, 0.3);
+            z-index: 1000;
+            pointer-events: none;
+            animation: radar-sweep 8s linear infinite;
+        }
+
+        @keyframes radar-sweep {
+            0% { top: -5%; }
+            100% { top: 105%; }
+        }
+
+        /* LIGHTER, MORE SOPHISTICATED TYPOGRAPHY */
+        .title-monument { 
+            font-family: 'Monument Extended', sans-serif; 
+            font-weight: 500; /* Lighter weight for premium elegance */
+            line-height: 1.25; 
+            text-transform: uppercase; 
+            color: #030507; 
+            letter-spacing: 0.02em; 
+        }
+        
+        .ui-sync { 
+            font-family: 'Syncopate', sans-serif; 
+            text-transform: uppercase !important; 
+            letter-spacing: 0.18em; 
+            font-weight: 600; 
+        }
+
+        .body-lexend { 
+            font-family: 'Lexend', sans-serif; 
+            color: #374151; 
+            font-weight: 300; 
+            line-height: 1.75; 
+        }
+
+        .scrollbar-hidden::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hidden {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .glow-border {
+            box-shadow: 0 0 0 1px rgba(24, 119, 242, 0.06);
+            transition: all 0.3s ease;
+        }
+        .glow-border:hover {
+            box-shadow: 0 0 12px rgba(24, 119, 242, 0.12);
+            border-color: rgba(24, 119, 242, 0.25);
+        }
+        
+        /* Custom Smooth Transitions */
+        .transition-all-custom {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+    </style>
+</head>
+<body class="bg-[#F9FAFB] text-nearblack body-lexend text-sm md:text-base selection:bg-fbblue/20">
+
+    <div class="radar-line"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="fixed top-0 w-full z-[100] py-4 px-6 md:px-10 flex justify-between items-center bg-white/95 backdrop-blur-md border-b border-gray-100">
+        <div class="flex items-center space-x-3">
+            <img src="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png" class="h-5 md:h-6" alt="15D Wings">
+            <span class="text-gray-300 hidden md:inline">|</span>
+            <span class="ui-sync text-[8px] text-gray-400 tracking-widest hidden md:inline">COVENANT ARCHITECTURE</span>
+        </div>
+        
+        <!-- Toggle System Controls -->
+        <div class="flex bg-gray-100 p-1 rounded-none space-x-1 border border-gray-200">
+            <button onclick="switchTab('tos')" id="btn-tos" class="px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom bg-white text-fbblue shadow-sm">
+                Agreement of Collaboration
+            </button>
+            <button onclick="switchTab('privacy')" id="btn-privacy" class="px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom text-gray-500 hover:text-nearblack">
+                Privacy Policy & Security
+            </button>
+        </div>
+
+        <a href="https://15dwings.com.ng/flight%20request" class="ui-sync text-[7px] md:text-[8px] bg-fbblue text-white px-3 md:px-5 py-2.5 hover:bg-nearblack transition duration-300">
+            REQUEST FLIGHT
+        </a>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="tech-grid min-h-screen pt-24 md:pt-36 pb-20 px-4 md:px-10 max-w-[1600px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Sidebar Navigation / Filter Pane -->
+        <div class="lg:col-span-3 lg:sticky lg:top-36 h-fit space-y-6">
+            
+            <!-- Context Header Card -->
+            <div class="bg-white p-6 border border-gray-100 shadow-sm relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 h-full bg-fbblue"></div>
+                <p class="ui-sync text-[9px] text-fbblue mb-2">SYSTEM ALLY & OPERATOR</p>
+                <h3 class="title-monument text-lg tracking-wider">15D WINGS</h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                    A premium aviation brand and trading name of <br><strong>Sky Party LTD</strong> (RC 8997727). Dedicated to supporting passengers, brokers, and certified aircraft operators with API-backed capital guarantees, digital manifest synchronization, and strategic dispatch optimization.
+                </p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px] text-gray-400">
+                    <span>Revision: 2026.04</span>
+                    <span class="inline-block w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                </div>
+            </div>
+
+            <!-- Stakeholder Filter Controls -->
+            <div class="bg-white p-6 border border-gray-100 shadow-sm">
+                <p class="ui-sync text-[9px] text-gray-400 mb-4 tracking-wider">FILTER BY STAKEHOLDER</p>
+                <div class="space-y-2" id="filter-controls">
+                    <button onclick="filterContent('all')" class="w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center bg-gray-50 border-l-2 border-fbblue text-nearblack font-semibold" id="filter-all">
+                        <span>Show All Clauses</span>
+                        <span class="text-[9px] bg-gray-200 text-gray-600 px-1.5 py-0.5 rounded">All</span>
+                    </button>
+                    <button onclick="filterContent('client')" class="w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center hover:bg-gray-50 border-l-2 border-transparent text-gray-500 hover:text-nearblack" id="filter-client">
+                        <span>Clients & PAs</span>
+                        <span class="text-[9px] bg-blue-100 text-blue-700 px-1.5 py-0.5 rounded">Client</span>
+                    </button>
+                    <button onclick="filterContent('operator')" class="w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center hover:bg-gray-50 border-l-2 border-transparent text-gray-500 hover:text-nearblack" id="filter-operator">
+                        <span>Aircraft Operators</span>
+                        <span class="text-[9px] bg-emerald-100 text-emerald-700 px-1.5 py-0.5 rounded font-mono">Carrier</span>
+                    </button>
+                    <button onclick="filterContent('broker')" class="w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center hover:bg-gray-50 border-l-2 border-transparent text-gray-500 hover:text-nearblack" id="filter-broker">
+                        <span>Brokers & Agents</span>
+                        <span class="text-[9px] bg-purple-100 text-purple-700 px-1.5 py-0.5 rounded">Agent</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Anchor Index -->
+            <div class="bg-white p-6 border border-gray-100 shadow-sm">
+                <p class="ui-sync text-[9px] text-gray-400 mb-3 tracking-wider">SECTION ANCHORS</p>
+                <div class="space-y-2 text-xs text-gray-500" id="anchor-list">
+                    <!-- Dynamic anchors will show depending on selected document -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Document View Panel -->
+        <div class="lg:col-span-9 bg-white p-6 md:p-12 border border-gray-100 shadow-sm relative">
+            
+            <!-- Document 1: TERMS OF SERVICE / AGREEMENT OF COLLABORATION -->
+            <article id="doc-tos" class="space-y-16">
+                
+                <header class="border-b border-gray-100 pb-8">
+                    <span class="text-xs ui-sync text-fbblue bg-blue-50 px-2.5 py-1 inline-block mb-4">MUTUAL TRUST COVENANT</span>
+                    <h1 class="title-monument text-2xl md:text-3xl text-nearblack tracking-wide">Agreement of Collaboration</h1>
+                    <p class="text-xs text-gray-400 mt-2 font-mono">EFFECTIVE DATE: MARCH 29, 2026 | COOPERATIVE REVISION 26-D (DIPLOMATIC ARCHITECTURE)</p>
+                </header>
+
+                <!-- Preamble / Introduction -->
+                <section class="space-y-4 filter-target" data-stakeholders="all client operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">1.0 Purpose & Operational Synergy</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        This covenant weaves an exquisite tapestry of operational trust and deep financial synergy between our distinguished charterers, dedicated personal assistants, elite brokerage houses, and our certified aircraft operating partners (the "Operators"). 15D Wings is a premium, high-fidelity flight-coordination, safety-assurance, and dispatch-support infrastructure operated with grace under the corporate registry of <br><strong>Sky Party LTD</strong> (RC 8997727), registered under the laws of the Federal Republic of Nigeria.
+                    </p>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        <br><strong>Our Collaborative Philosophy:</strong> 15D Wings is <br><strong>not a direct air carrier</strong>. It does not own, maintain, or physically fly aircraft. The platform acts as a cooperative dispatch support system, providing real-time data verification, proactive flight tracking, and secure banking integrations. All physical flights are executed with absolute authority by direct air carriers holding valid, active Air Operator Certificates (AOC) issued by regional civil aviation authorities (such as the NCAA in Nigeria).
+                    </p>
+                </section>
+
+                <!-- Customization Complexity Index (CCI) -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">2.0 Customization Complexity Index (CCI)</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        To align client expectations beautifully and allow operating partners ample preparation time, the platform utilizes the <br><strong>Customization Complexity Index (CCI)</strong>. This classification helps us pre-calculate resource allocations, operational buffers, and financial structures before flight confirmation.
+                    </p>
+                    
+                    <div class="overflow-x-auto border border-gray-100 rounded-sm">
+                        <table class="w-full text-left text-xs font-mono">
+                            <thead>
+                                <tr class="bg-gray-50 border-b border-gray-100 text-gray-500">
+                                    <th class="p-3">CCI Level</th>
+                                    <th class="p-3">Classification</th>
+                                    <th class="p-3">Collaborative Scope</th>
+                                    <th class="p-3">System Support</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100 text-gray-600">
+                                <tr>
+                                    <td class="p-3 font-semibold text-fbblue">CCI-0</td>
+                                    <td class="p-3">Standard Flight</td>
+                                    <td class="p-3">Default elite configurations, standard catering profiles.</td>
+                                    <td class="p-3">Direct Dispatch Sequencing</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold text-fbblue">CCI-1</td>
+                                    <td class="p-3">Light Tailoring</td>
+                                    <td class="p-3">Fine beverage selection, specific cabin ambiance, or minor adjustments.</td>
+                                    <td class="p-3">Soft Secondary Asset Alerts</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold text-fbblue">CCI-2</td>
+                                    <td class="p-3">Operational Tailoring</td>
+                                    <td class="p-3">Allergy-sensitive coordination, on-ramp secure transport, specialized baggage.</td>
+                                    <td class="p-3">Active Standby Pre-Verification</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold text-fbblue">CCI-3</td>
+                                    <td class="p-3">Critical Support</td>
+                                    <td class="p-3">Medical monitoring, specialized overflight clearances, time-critical multi-leg routing.</td>
+                                    <td class="p-3">API-Driven Standby & Route Mapping</td>
+                                </tr>
+                                <tr class="bg-amber-50/40 text-amber-800">
+                                    <td class="p-3 font-semibold">CCI-X</td>
+                                    <td class="p-3">Exceptional Requests</td>
+                                    <td class="p-3">Parameters that exceed civil aviation safety standard windows.</td>
+                                    <td class="p-3">Collaborative Alternative Redrafting</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- The Five-Pillar Integrity Model -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client operator">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">3.0 The Five-Pillar Integrity Standard</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        To maintain a flawless safety standard and protect the flight crew's legal operating envelope, the platform works hand-in-hand with Operators to verify <br><strong>Five Core Operational Pillars</strong> prior to flight release. Our smooth validation processes ensure each requirement is fully satisfied so your journey remains effortless.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-5 gap-4 mt-6">
+                        <div class="border border-gray-100 p-4 bg-gray-50/50">
+                            <span class="text-fbblue font-bold block mb-1">01. Permits</span>
+                            <p class="text-xs text-gray-500">Securing active diplomatic overflight and landing clearances ahead of schedule.</p>
+                        </div>
+                        <div class="border border-gray-100 p-4 bg-gray-50/50">
+                            <span class="text-fbblue font-bold block mb-1">02. Aircraft Setup</span>
+                            <p class="text-xs text-gray-500">Ensuring the specific aircraft tail is mechanically ready and physically positioned.</p>
+                        </div>
+                        <div class="border border-gray-100 p-4 bg-gray-50/50">
+                            <span class="text-fbblue font-bold block mb-1">03. Crew Readiness</span>
+                            <p class="text-xs text-gray-500">Confirming certified flight crews are active, positioned, and well within legal duty limits.</p>
+                        </div>
+                        <div class="border border-gray-100 p-4 bg-gray-50/50">
+                            <span class="text-fbblue font-bold block mb-1">04. Fuel Assurance</span>
+                            <p class="text-xs text-gray-500">Validating pre-arranged fuel releases with local on-ramp suppliers to prevent delay.</p>
+                        </div>
+                        <div class="border border-gray-100 p-4 bg-gray-50/50">
+                            <span class="text-fbblue font-bold block mb-1">05. Capital Security</span>
+                            <p class="text-xs text-gray-500">Confirming client funds are verified and safely allocated in escrow to guarantee operator payout.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Client-Side Rules & Manifest Data -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">4.0 Client & Personal Assistant Responsibilities</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <div class="border-b border-gray-100 pb-4">
+                            <h3 class="font-semibold text-nearblack mb-1">4.1 Strict Manifest Integrity & Document Validity</h3>
+                            <p>
+                                Clients and their authorized agents are gracefully requested to submit comprehensive, accurate manifest details for all passengers. Under NCAA and FAAN security protocols, names must match passport/ID data <br><strong>exactly</strong> as displayed on the Machine Readable Zone (MRZ). Any mismatches will result in boarding denial.
+                            </p>
+                            <p class="text-xs text-red-600 mt-2 font-mono">
+                                * The Passport Validity Rule is Absolute: Passport must be valid for the required statutory period beyond the arrival date. No exceptions are logged.
+                            </p>
+                        </div>
+                        <div class="border-b border-gray-100 pb-4">
+                            <h3 class="font-semibold text-nearblack mb-1">4.2 Passenger Roster Adjustments (Secure Registration Gate)</h3>
+                            <p>
+                                Unlike commercial ticket adjustments, private aviation manifests require formal airspace agency registration (NAMA in Nigeria). Any passenger roster change requested close to our scheduled departure window requires full refiling, exposing the mission to immediate slot delays. To protect your arrival timing, the system utilizes a streamlined registration gate to finalize passenger rosters.
+                            </p>
+                        </div>
+                        <div class="border-b border-gray-100 pb-4">
+                            <h3 class="font-semibold text-nearblack mb-1">4.3 Financial Settlement Timelines</h3>
+                            <p>
+                                To ensure every exquisite detail of your mission is prepared to perfection, payment must be fully cleared and visible in our account prior to our established financial milestone lock. "Proof of transfer" slips, pending bank drafts, or conversion notices are <br><strong>not</strong> accepted as cleared funds. Failure to settle balance gates prior to this lock initiates an automated fallback-allocation or alternative scheduling procedure.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-nearblack mb-1">4.4 Cancellation Policies & Flight Credits</h3>
+                            <p>
+                                Voluntary client-side cancellations result in standard asset fees being processed as <br><strong>Flight Credits</strong> inside our operator network. Planning and advisory administrative fees accrued during the mission initiation stage are deemed <br><strong>fully earned</strong> at our mutual operational freeze gate and are non-refundable.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Cash Flow Support, Escrow, and Milestone Disbursements -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client operator">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">5.0 Banking Escrow Guarantees & Cash Flow Alignment</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <p class="leading-relaxed">
+                            We respect that mobilizing a private heavy jet requires substantial operational capital. To foster trust and protect our operating partners from the collection delays common in traditional charter arrangements, we have established a secure, API-driven financial partnership with Tier-1 banking networks (including Providus, Stanbic, Paymob, and CIB).
+                        </p>
+                        
+                        <div class="border-b border-gray-100 pb-4">
+                            <h3 class="font-semibold text-nearblack mb-1">5.1 100% Guaranteed Escrow Visibility</h3>
+                            <p>
+                                When a flight is confirmed, 
+                                <br><strong>100% of the operator's payout is deposited and locked</strong> 
+                                inside a secure, mission-specific bank escrow wallet. Inside the Operator Portal, this is displayed in real-time as <strong class="text-emerald-600 font-mono">[MISSION_FUND_STATUS: SECURED_AND_ALLOCATED]</strong>. This serves as an absolute, bank-backed guarantee that the capital is fully funded and dedicated exclusively to your tail number.
+                            </p>
+                        </div>
+                        <div class="border-b border-gray-100 pb-4">
+                            <h3 class="font-semibold text-nearblack mb-1">5.2 Supportive Phased Disbursements</h3>
+                            <p>
+                                To actively support Operator cash flow and keep logistics moving effortlessly, the escrow system activates a streamlined, three-step disbursement model:
+                            </p>
+                            <ul class="list-disc pl-5 space-y-2 mt-2 font-mono text-xs text-gray-600 bg-gray-50 p-4 border border-gray-100">
+                                <li>
+                                    <br><strong>Mobilization Release Phase:</strong> 
+                                    Upon Warm Activation, an immediate upfront segment is disbursed to cover direct handling, crew positioning, and scheduling overheads.
+                                </li>
+                                <li>
+                                    <br><strong>Pre-Departure Fuel Milestone Phase:</strong> 
+                                    The designated fuel allocation is disbursed directly upon verification of flight permits. For domestic routings, this permit gate is bypassed automatically to initiate the fueling release instantly.
+                                </li>
+                                <li>
+                                    <br><strong>Final Balance Release Phase:</strong> 
+                                    The remaining balance of the contract is disbursed automatically and promptly upon verified takeoff, verified by automated global flight telemetry.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Operator Tiers, Triggers & Obligations -->
+                <section class="space-y-6 filter-target" data-stakeholders="all operator">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">6.0 Operator Code & Activation Tiers</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <p>
+                            Operators inside the 15D Wings ecosystem are categorized into three structured activation levels. Higher tiers carry binding performance duties:
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 font-mono text-xs my-4">
+                            <div class="p-4 bg-gray-50 border border-gray-100">
+                                <span class="text-gray-500 font-bold block mb-1">TIER 1: SOFT HOLD</span>
+                                <span>No technical routing committed. Early stage mission planning and positioning mapping. No financial obligation.</span>
+                            </div>
+                            <div class="p-4 bg-gray-50 border border-gray-100">
+                                <span class="text-orange-500 font-bold block mb-1">TIER 2: WARM ACTIVATION</span>
+                                <span>Crew alerted, tail position noted. Permit submission queue initialized. Basic operator coordination overhead reimbursed if halted.</span>
+                            </div>
+                            <div class="p-4 bg-gray-50 border border-gray-100">
+                                <span class="text-red-500 font-bold block mb-1">TIER 3: FULL ACTIVATION</span>
+                                <span>Aircraft locked, crew duty hours ticking, physical landing permits assigned. Real funds fully committed under non-retractable guarantees.</span>
+                            </div>
+                        </div>
+
+                        <div class="border-b border-gray-100 pb-4">
+                            <h3 class="font-semibold text-nearblack mb-1">6.1 Mandatory Written-Only Communication</h3>
+                            <p>
+                                Verbal authorizations, phone declarations, or voice notes regarding fleet status, crew readiness, or maintenance compliance are contractually invalid. To maintain traceability, operators must issue explicit written status reports. Voice logs must be backed up by email or systemic textual declarations within a brief operational synchronization window.
+                            </p>
+                        </div>
+
+                        <div class="border-b border-gray-100 pb-4">
+                            <h3 class="font-semibold text-nearblack mb-1">6.2 Automated Pivot Triggers (Ecosystem Circuit Breakers)</h3>
+                            <p>
+                                To ensure our travelers experience uninterrupted luxury and complete peace of mind, the platform enforces automated operational "circuit breakers." A system-initiated <br><strong>Pivot to Secondary Asset</strong> occurs smoothly to protect your absolute travel schedule under the following circumstances:
+                            </p>
+                            <ul class="list-disc pl-5 space-y-2 mt-2 font-mono text-xs text-red-700 bg-red-50/50 p-4 border border-red-100">
+                                <li><br><strong>Permit Sync Phase:</strong> Landing or overflight permits remain unreleased as we approach our protective document lock.</li>
+                                <li><br><strong>Slot Verification Phase:</strong> NAMA slot domestic confirmation is unconfirmed or remains strictly unfinalized.</li>
+                                <li><br><strong>Crew Legality Lock Phase:</strong> Crew return legs reliant on unauthorized duty extensions, manual crew discretion sheets, or unpositioned relief crew.</li>
+                                <li><br><strong>Crew Physical Presence Phase:</strong> Pilot-in-Command (PIC) or First Officer (FO) are not fully positioned in the departure city within our necessary preparation window.</li>
+                                <li><br><strong>PIC Responsiveness Phase:</strong> Flight crew / PIC fails to reply to direct platform operations query within our brief communication gate.</li>
+                                <li><br><strong>Divergent Reporting Phase:</strong> Technical operators and ground crews issue conflicting diagnostic or positional reports that require comprehensive offline validation.</li>
+                                <li><br><strong>Fuel Release Gate Phase:</strong> Failure to provide a verified Fuel Release Number (FRN) or valid receipt confirmations past our standard preparation threshold.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="font-semibold text-nearblack mb-1">6.3 Strict Anti-Renegotiation Protections</h3>
+                            <p>
+                                Any attempt by an Operator to modify pricing models, insert fuel surcharges, adjust aircraft tail numbers without formal structural consent, or alter general terms after Tier 3 lock will result in immediate programmatic freeze of the mission, routing to the designated Shadow Asset, and systemic review of the Operator's regional certification standing.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Empowered Operator Self-Service & Collaborative Milestones -->
+                <section class="space-y-6 filter-target" data-stakeholders="all operator">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">7.0 Empowered Self-Service & Collaborative Flight Timelines</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <p>
+                            We appreciate how valuable a flight dispatcher’s time is. To eliminate administrative back-and-forth and constant phone calls, the platform operates on an <br><strong>Inverted Data Burden</strong> model, driven by a <br><strong>Collaborative Self-Service Portal</strong>. 
+                            Rather than our team chasing your dispatchers, the Operator is granted a secure, time-buffered digital portal to upload pre-departure milestones at their convenience.
+                        </p>
+                        <div class="border-l-2 border-fbblue pl-4 py-2 font-mono text-xs space-y-2 bg-gray-50 p-4">
+                            <p class="font-bold text-nearblack">SHARED TIMELINE COLLABORATIONS:</p>
+                            <p><strong>Stage 1 (Fuel Commitment):</strong> Operator uploads the supplier fuel invoice or credit booking within the Fuel Assurance Evidence Lock (FAEL) window, unlocking the fuel prep payment.</p>
+                            <p><strong>Stage 2 (Regulatory Clearances):</strong> Approved permit PDFs and Fuel Release Numbers (FRN) are registered in the portal prior to the SLA Document Freeze Gate (SDFG).</p>
+                            <p><strong>Stage 3 (Departure Attestation):</strong> Final crew and tail declarations are confirmed prior to the Crew Status Attestation Gate (CSAG).</p>
+                        </div>
+                        <div class="p-4 bg-blue-50 border border-blue-100 text-blue-800 text-xs font-mono">
+                            <br><strong>GENTLE RE-ALLOCATION RULE [MISSION_STATE: COOPERATIVE_REROUTING]:</strong> 
+                            To ensure the client’s scheduled Slot is protected and to prevent cascading delays in domestic or international airspace, if a milestone remains unverified as a buffer window closes, the system will assume an operational roadblock has occurred. The system will politely transition the flight state to cooperative rerouting, allowing a standby partner to absorb the flight while preserving your team’s performance standing for subsequent missions.
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Broker-Specific Provisions -->
+                <section class="space-y-6 filter-target" data-stakeholders="all broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">8.0 Broker & Intermediary Protocols</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <p>
+                            Third-party retail brokers, lifestyle agencies, and family office representatives must abide by these strict compliance rails:
+                        </p>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li><br><strong>White-Label Communication:</strong> Brokers must declare passenger profiles and secure digital forms immediately. Hiding proxy identities from regional security lists (NAMA/FAAN/NCAA) is illegal.</li>
+                            <li><br><strong>Client-Side Escrow Integrity:</strong> Brokers must mirror our strict payment visibility gates. If the client funds do not clear the broker's platform in time to settle our established operational security milestone, the system triggers the automatic pivot protocol.</li>
+                            <li><br><strong>Accurate Agency Data Inputs:</strong> Brokers hold primary legal liability for any miskeyed alphanumeric passport details, expired visa details, or missing customs addresses (P.O. Boxes are strictly invalid for APIS systems).</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Fuel Assurance Protocols -->
+                <section class="space-y-6 filter-target" data-stakeholders="all operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">9.0 Fuel Assurance & Operational Verification</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <p>
+                            Jet A-1 fuel availability in Nigeria and specific international destination ramps is designated a core system risk. Our Ground Intelligence network evaluates fuel readiness in structured stages:
+                        </p>
+                        <div class="border-l-2 border-fbblue pl-4 py-2 font-mono text-xs space-y-2">
+                            <p><strong>Preparation Phase:</strong> Operational status is set to PENDING upon initial documentation and proforma upload.</p>
+                            <p><strong>Confirmation Phase:</strong> Status rises to CONFIRMED once the unique Fuel Release Number (FRN) is verified and logged.</p>
+                            <p><strong>Real-Time Execution Phase:</strong> Status rises to VERIFIED upon final dispatch tracking and fuel truck position alignment.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Regional Cooperation (NAMA/ECAA) -->
+                <section class="space-y-6 filter-target" data-stakeholders="all operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">10.0 Regional Cooperation & Local Authority Alignment</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <p>
+                            We understand that local civil aviation authorities (such as NAMA/NCAA in Nigeria or the ECAA in Egypt) operate within highly strict frameworks. Because Operators maintain primary relationships with these local offices, we rely on your team's local expertise to secure standard local clearances.
+                        </p>
+                        <p>
+                            To maintain the high-reliability standard of our shared ecosystem, if regional permit delays or military slot restrictions arise, we expect our partners to coordinate directly with the local FBO. If a clearance cannot be verified within our standard safety buffer, the platform’s decision engine will politely proceed with standby commercial rerouting to protect the passenger's business schedule, with no impact on your long-term fleet status.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Algorithmic Shadowing -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">11.0 Algorithmic Shadowing & Supportive Re-Routing</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <p>
+                            To ensure VVIP travelers reach their destinations with absolute certainty while respecting the natural schedule disruptions that operators face, 15D Wings utilizes an API-driven <br><strong>Algorithmic Shadowing</strong> model:
+                        </p>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li><br><strong>Dynamic commercial alignment:</strong> If an unforeseen technical delay occurs on the primary aircraft, our platform immediately maps out premium alternative options (including luxury commercial first-class or neighboring standby operator fleets) via active API links.</li>
+                            <li><br><strong>Fair Reimbursement Policy:</strong> Clients receive immediate, automated financial adjustments corresponding to the chosen alternative path, ensuring complete transparency and peace of mind.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- System Authority & Liability Limits -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">12.0 Limits of Liability & Absolute System Rule</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <div class="p-4 bg-gray-50 border border-gray-100 font-mono text-xs">
+                            <br><strong>THE SYSTEM RULE:</strong> "If any critical verification, dispute, or explanation requires extended discussion beyond our swift-decision protocol, the mission command architecture automatically triggers a secondary pivot. Redundancy bypasses debate."
+                        </div>
+                        <p>
+                            <br><strong>Aviation Safety Indemnity:</strong> Under no circumstances shall Sky Party LTD, 15D Wings, or their respective directors, crew, or ground intelligence agents be held liable for third-party operator failures, meteorological delays, physical runway restrictions, regional slot shutdowns, or automated trigger activation events.
+                        </p>
+                    </div>
+                </section>
+
+            </article>
+
+            <!-- Document 2: PRIVACY POLICY -->
+            <article id="doc-privacy" class="space-y-16 hidden">
+                
+                <header class="border-b border-gray-100 pb-8">
+                    <span class="text-xs ui-sync text-fbblue bg-blue-50 px-2.5 py-1 inline-block mb-4">DATA SECURITY PROTOCOL</span>
+                    <h1 class="title-monument text-2xl md:text-3xl text-nearblack tracking-wide">Privacy Policy & Secure Data Manifesto</h1>
+                    <p class="text-xs text-gray-400 mt-2 font-mono">LAST UPDATED: MARCH 29, 2026 | NDPR & GDPR COMPLIANT SECURITY</p>
+                </header>
+
+                <!-- Data Protection Framework -->
+                <section class="space-y-4 filter-target" data-stakeholders="all client operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">1.0 Data Protection Framework & Jurisdiction</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        Because premium aviation manifests require highly sensitive Passenger Identifiable Information (PII) and VVIP flight tracking logs, our data pipelines are engineered to meet the strict legal constraints of the <strong>Nigeria Data Protection Regulation (NDPR)</strong>, the <strong>General Data Protection Regulation (GDPR)</strong>, and national security directives governing global <strong>Advance Passenger Information Systems (APIS)</strong>.
+                    </p>
+                </section>
+
+                <!-- Data Ingestion Pipelines & MRZ Scanning -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">2.0 Types of Data Captured & Use Contexts</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        To fulfill border control clearances, immigration checklists, flight routing applications, and manifest generations, the platform securely ingests and paths the following records:
+                    </p>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-600 font-light">
+                        <li><br><strong>Primary Identification Parameters:</strong> Complete legal surname, given names, date of birth, gender, and nationality matching official passports.</li>
+                        <li><br><strong>APIS Metrics:</strong> High-resolution physical passport scans, passport numbers, expiration periods, visas, physical destination addresses (P.O. Boxes are invalid), and country of permanent residence.</li>
+                        <li><br><strong>VVIP Health and Safety Declarations:</strong> Yellow Fever Vaccination statuses, active bio-security declarations, and direct dietary allergen metrics.</li>
+                        <li><br><strong>Luggage and Cargo Metrics:</strong> Physical weight, scale dimensions, and operational characteristics of accompanying pets or cargo packages.</li>
+                    </ul>
+                </section>
+
+                <!-- Transmission Rules & Encryption Guardrails -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">3.0 Strict Digital Security Mandates</h2>
+                    <div class="space-y-4 text-gray-600 font-light text-base">
+                        <div class="p-4 bg-red-50 border border-red-100 text-red-800 text-xs font-mono">
+                            <br><strong>ANTI-PLAINTEXT TRANSMISSION BAN:</strong> Passenger passport details, personal addresses, or flight manifests must *never* be sent via plain text SMS, normal iMessage, or unencrypted email chains.
+                        </div>
+                        <p>
+                            To prevent data leaks, our system uses three secure, encrypted methodologies to gather passenger files safely:
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-4">
+                            <div class="border border-gray-100 p-5 bg-white shadow-sm">
+                                <span class="text-fbblue font-bold block mb-2">01. Secure Client Portal</span>
+                                <p class="text-xs text-gray-500">Encrypted transmission pipeline (SSL/TLS 1.3) utilizing optical-character reading engines to directly process passport scans into flight databases without raw persistent storage.</p>
+                            </div>
+                            <div class="border border-gray-100 p-5 bg-white shadow-sm">
+                                <span class="text-fbblue font-bold block mb-2">02. Locked Spreadsheets</span>
+                                <p class="text-xs text-gray-500">Password-protected templates requiring PAs or family offices to submit encrypted Excel files, with access passwords issued via independent communication lines.</p>
+                            </div>
+                            <div class="border border-gray-100 p-5 bg-white shadow-sm">
+                                <span class="text-fbblue font-bold block mb-2">03. Physical "Conci-Scan"</span>
+                                <p class="text-xs text-gray-500">In-person optical MRZ scanning via enterprise biometric tablets. Data is immediately populated into our CRM; no physical paper copies are kept.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Third Party Sharing Policies -->
+                <section class="space-y-6 filter-target" data-stakeholders="all operator broker">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">4.0 Third-Party Sharing Rules & Customs Clearances</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        Data is shared strictly on a <br><strong>need-to-know, operational basis</strong> with:
+                    </p>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-600 font-light">
+                        <li><br><strong>Civil Aviation Regulators:</strong> NAMA, NCAA, FAAN (Nigeria), ECAA (Egypt) and international counterparts (e.g., FAA, Transport Canada) for regulatory manifest checks.</li>
+                        <li><br><strong>Direct Aircraft Crew:</strong> The Captain/PIC receives the mandatory physical manifest grid as part of the weight and balance package.</li>
+                        <li><br><strong>FBO & VIP Protocol Teams:</strong> Ground handling agents receive passenger names and transport profiles to secure tarmac clearances.</li>
+                    </ul>
+                </section>
+
+                <!-- Data Retention & Deletion Laws -->
+                <section class="space-y-6 filter-target" data-stakeholders="all client">
+                    <h2 class="ui-sync text-xs text-fbblue border-l-2 border-fbblue pl-3">5.0 Storage Retention & Deletion Rights</h2>
+                    <p class="leading-relaxed text-gray-600 font-light text-base">
+                        All manifest data uploaded is automatically deleted or anonymized inside our core mission platform following our standard security retention cycle, save for mandatory tax records or FAA structural archives. Passenger representatives may request complete database expungement at any point by reaching out to our Data Protection Officer at <strong class="text-nearblack font-semibold">concierge@15dwings.com.ng</strong>.
+                    </p>
+                </section>
+
+            </article>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-20 py-10 px-6 border-t border-gray-100 bg-white">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0 text-xs text-gray-400">
+            <div class="flex items-center space-x-3">
+                <img src="https://uploads.onecompiler.io/43z22g7dk/44b5wdtpn/1000301979.png" class="h-4" alt="15D Wings">
+                <span>© 2026 Sky Party LTD RC 8997727. All Rights Reserved.</span>
+            </div>
+            <div class="flex space-x-6 ui-sync text-[8px]">
+                <span class="text-fbblue">ARCHITECTS OF CERTAINTY</span>
+                <a href="mailto:concierge@15dwings.com.ng" class="hover:text-nearblack transition">CONTACT OPERATIONS</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Navigation Logic -->
+    <script>
+        const anchorsData = {
+            tos: [
+                { id: "1.0", label: "Operating Capacity", text: "1.0 Purpose" },
+                { id: "2.0", label: "CCI Classification", text: "2.0 CCI Index" },
+                { id: "3.0", label: "Five Pillars", text: "3.0 Pillars" },
+                { id: "4.0", label: "Client Requirements", text: "4.0 Clients" },
+                { id: "5.0", label: "Banking Escrows", text: "5.0 Cash Flow Guarantee" },
+                { id: "6.0", label: "Operator Triggers", text: "6.0 Operators" },
+                { id: "7.0", label: "Empowered Portal", text: "7.0 Shared Milestones" },
+                { id: "8.0", label: "Broker Protocols", text: "8.0 Brokers" },
+                { id: "9.0", label: "Fuel Assurance Rules", text: "9.0 Fuel" },
+                { id: "10.0", label: "Regional Alignment", text: "10.0 Regional Rules" },
+                { id: "11.0", label: "Algo Shadowing", text: "11.0 Scalability" },
+                { id: "12.0", label: "Limits of Liability", text: "12.0 Indemnity" }
+            ],
+            privacy: [
+                { id: "1.0", label: "Data Jurisdiction", text: "1.0 Framework" },
+                { id: "2.0", label: "Captured Datatypes", text: "2.0 Information" },
+                { id: "3.0", label: "Security & Encryption", text: "3.0 Protection" },
+                { id: "4.0", label: "Regulatory Sharing", text: "4.0 Clearances" },
+                { id: "5.0", label: "Storage & Retention", text: "5.0 Retention" }
+            ]
+        };
+
+        let currentTab = 'tos';
+        let currentFilter = 'all';
+
+        function switchTab(tabId) {
+            currentTab = tabId;
+            const tosBtn = document.getElementById('btn-tos');
+            const privacyBtn = document.getElementById('btn-privacy');
+            const tosDoc = document.getElementById('doc-tos');
+            const privacyDoc = document.getElementById('doc-privacy');
+
+            // Toggle styling of control buttons
+            if (tabId === 'tos') {
+                tosBtn.className = "px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom bg-white text-fbblue shadow-sm";
+                privacyBtn.className = "px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom text-gray-500 hover:text-nearblack";
+                tosDoc.classList.remove('hidden');
+                privacyDoc.classList.add('hidden');
+            } else {
+                privacyBtn.className = "px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom bg-white text-fbblue shadow-sm";
+                tosBtn.className = "px-3 md:px-5 py-1.5 text-[9px] md:text-[10px] ui-sync transition-all-custom text-gray-500 hover:text-nearblack";
+                privacyDoc.classList.remove('hidden');
+                tosDoc.classList.add('hidden');
+            }
+
+            renderAnchors();
+            filterContent(currentFilter); // Reapply current filter context
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderAnchors() {
+            const container = document.getElementById('anchor-list');
+            container.innerHTML = '';
+            
+            anchorsData[currentTab].forEach(anchor => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left py-1 hover:text-fbblue transition block border-b border-gray-50 pb-1.5 truncate";
+                btn.innerHTML = `<span class="font-mono text-fbblue mr-1">${anchor.id}</span> ${anchor.label}`;
+                
+                // Native smooth scrolling mechanism
+                btn.onclick = () => {
+                    const sections = document.querySelectorAll(`#doc-${currentTab} h2`);
+                    for (let s of sections) {
+                        if (s.textContent.includes(anchor.id)) {
+                            s.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                            break;
+                        }
+                    }
+                };
+                container.appendChild(btn);
+            });
+        }
+
+        function filterContent(stakeholder) {
+            currentFilter = stakeholder;
+            
+            // Set active states on buttons
+            const buttons = ['all', 'client', 'operator', 'broker'];
+            buttons.forEach(btnId => {
+                const element = document.getElementById(`filter-${btnId}`);
+                if (btnId === stakeholder) {
+                    element.className = "w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center bg-gray-100 border-l-2 border-fbblue text-nearblack font-semibold";
+                } else {
+                    element.className = "w-full text-left px-3 py-2 text-xs ui-sync flex justify-between items-center hover:bg-gray-50 border-l-2 border-transparent text-gray-500 hover:text-nearblack";
+                }
+            });
+
+            // Show/Hide specific content blocks
+            const blocks = document.querySelectorAll('.filter-target');
+            blocks.forEach(block => {
+                const targets = block.getAttribute('data-stakeholders').split(' ');
+                if (stakeholder === 'all' || targets.includes(stakeholder)) {
+                    block.style.display = 'block';
+                    block.classList.add('opacity-100');
+                } else {
+                    block.style.display = 'none';
+                    block.classList.remove('opacity-100');
+                }
+            });
+        }
+
+        // Initialize view on load
+        window.onload = function() {
+            renderAnchors();
+            filterContent('all');
+        }
+    </script>
+</body>
+</html>
